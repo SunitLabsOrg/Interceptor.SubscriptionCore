@@ -1,0 +1,6 @@
+@Interceptor.SubscriptionCore_HostAddress = http://localhost:5028
+
+GET {{Interceptor.SubscriptionCore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
